@@ -12,11 +12,11 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 - Pricing: Freemium
 - License: Apache-2.0 for the open-source database; hosted offerings are separate
 - Platforms: Windows, macOS, Linux
-- Documentation: https://docs.trychroma.com/
+- Documentation: https://docs.trychroma.com/docs/overview/introduction
 
 ### Description
 
-Chroma is a vector database used to store embeddings so an app can retrieve related text. The open-source project is Apache-2.0. Hosted Chroma options are separate products.
+Chroma stores documents alongside embeddings, the numerical representations that let an app search for related content. You can run the Apache-2.0 database yourself or use Chroma Cloud, which offers starter credits and then charges for usage.
 
 ### Key Features
 
@@ -27,7 +27,7 @@ Chroma is a vector database used to store embeddings so an app can retrieve rela
 
 ### Best For
 
-Developers building a first retrieval-augmented generation app who want a straightforward store.
+Developers building their first app that searches documents for context before generating an answer.
 
 ### Last Verified
 
@@ -44,7 +44,7 @@ Developers building a first retrieval-augmented generation app who want a straig
 
 ### Description
 
-Qdrant is a vector database for similarity search. You can self-host the Apache-2.0 server or use Qdrant Cloud. Cloud pricing is separate from the open-source license.
+Qdrant is a vector database for similarity search. You can self-host the Apache-2.0 server or use Qdrant Cloud, which offers a free single-node tier and paid plans.
 
 ### Key Features
 
@@ -55,7 +55,7 @@ Qdrant is a vector database for similarity search. You can self-host the Apache-
 
 ### Best For
 
-Teams that need a production-minded vector database they can self-host or buy as a service.
+Teams that want to search by similarity and narrow the results by metadata, with the option to run the database themselves.
 
 ### Last Verified
 
@@ -72,7 +72,7 @@ Teams that need a production-minded vector database they can self-host or buy as
 
 ### Description
 
-Pinecone is a managed vector database for AI search features. It is a hosted commercial product. A free tier may exist, but that does not make the service open source.
+Pinecone runs and manages the vector database for you. Your app stores vectors and searches them through an API. The proprietary hosted service offers a free Starter plan and paid plans.
 
 ### Key Features
 
@@ -94,13 +94,13 @@ Teams that want a managed vector database and prefer not to operate the database
 - Category: Retrieval and Knowledge
 - Type: Self-hosted application
 - Pricing: Freemium
-- License: BSD-3-Clause for the open-source database; Weaviate Cloud is separate
+- License: BSD-3-Clause for core code; a separate enterprise license applies to code in `wl/`
 - Platforms: Linux, Docker, cloud
-- Documentation: https://weaviate.io/developers/weaviate
+- Documentation: https://docs.weaviate.io/weaviate
 
 ### Description
 
-Weaviate is an open-source vector database with a strong developer ecosystem. The core project uses a BSD-style license. Weaviate Cloud is a separate commercial offering.
+Weaviate stores objects and vectors so an app can combine keyword matches with similarity search. Its core code is BSD-3-Clause, and the `wl/` directory has a separate enterprise license. Weaviate Cloud offers managed hosting.
 
 ### Key Features
 
@@ -123,12 +123,12 @@ Developers who want an open-source vector database with an optional managed clou
 - Type: Library
 - Pricing: Free
 - License: MIT
-- Platforms: Windows, macOS, Linux
+- Platforms: Linux, Apple Silicon macOS, and x86-64 Windows for official CPU conda builds
 - Documentation: https://github.com/facebookresearch/faiss/wiki
 
 ### Description
 
-FAISS is a library for efficient similarity search over vectors. It is widely used under the hood in retrieval systems. FAISS is a library, not a full database product with a chat UI.
+FAISS is an MIT-licensed library that indexes vectors and finds the most similar ones. Your app handles document storage and uses the library to find the relevant vector IDs.
 
 ### Key Features
 
