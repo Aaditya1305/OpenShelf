@@ -5,7 +5,7 @@
 <p align="center">
   <a href="#start-here"><strong>Start here</strong></a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#developer-tools">Developer Tools</a>
+  <a href="#collections">Collections</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="#how-to-contribute">Contribute</a>
   &nbsp;&nbsp;·&nbsp;&nbsp;
@@ -19,17 +19,18 @@
 
 OpenShelf is a community library of useful tools and learning resources. People suggest entries, maintainers review them, and the pages stay in Markdown so anyone can read them or fix them.
 
-This is the parent project. Developer Tools is the first collection. Another subject can be added later as its own folder, when someone is ready to review it. Those folders are not here yet.
+This is the parent project. The current collections are **Developer Tools** and **AI and AI Agents**. More subjects can be added later as new folders when someone is ready to review them.
 
 Quality matters more than the length of the list.
 
 ## Start here
 
-1. Pick a category in [Developer Tools](#developer-tools).
-2. Open an entry. It links to the official site and says what the tool is for, who it helps, the price, and the license.
-3. See a missing tool or a wrong fact? Use [Contribute](#how-to-contribute). You do not need write access.
+1. Pick a collection below.
+2. Open a category, then open an entry.
+3. Each entry links to the official site and says what the tool is for, who it helps, the price, and the license.
+4. See a missing tool or a wrong fact? Use [Contribute](#how-to-contribute). You do not need write access.
 
-A free plan is not an open-source license. OpenShelf does not own the tools it lists.
+A free plan is not an open-source license. For AI tools, a tool license is also not the same as a model license. OpenShelf does not own the tools it lists.
 
 ## Mission
 
@@ -44,6 +45,7 @@ A free plan is not an open-source license. OpenShelf does not own the tools it l
 | Collection | What it covers |
 | --- | --- |
 | [Developer Tools](collections/developer-tools/README.md) | Editors, APIs, databases, Git, terminals, testing, DevOps, and everyday utilities |
+| [AI and AI Agents](collections/ai-and-agents/README.md) | Model APIs, local runtimes, chat apps, agents, retrieval, gateways, evaluation, and tracing |
 
 ## Developer Tools
 
@@ -57,6 +59,19 @@ A free plan is not an open-source license. OpenShelf does not own the tools it l
 | Testing and Debugging | [testing-debugging.md](collections/developer-tools/testing-debugging.md) |
 | DevOps and Infrastructure | [devops-infrastructure.md](collections/developer-tools/devops-infrastructure.md) |
 | Developer Utilities | [developer-utilities.md](collections/developer-tools/developer-utilities.md) |
+
+## AI and AI Agents
+
+| Category | What it means | Open |
+| --- | --- | --- |
+| Model and API Providers | Cloud access to AI models | [model-api-providers.md](collections/ai-and-agents/model-api-providers.md) |
+| Local Models and Runtimes | Run models on your own machine | [local-models-and-runtimes.md](collections/ai-and-agents/local-models-and-runtimes.md) |
+| Chat Apps and Interfaces | Apps where you chat with an AI | [chat-apps-and-interfaces.md](collections/ai-and-agents/chat-apps-and-interfaces.md) |
+| Agent Builders | Frameworks for multi-step AI actions | [agent-builders.md](collections/ai-and-agents/agent-builders.md) |
+| Retrieval and Knowledge | Let an AI search your documents | [retrieval-and-knowledge.md](collections/ai-and-agents/retrieval-and-knowledge.md) |
+| Tool Use and Gateways | Connect models and outside tools | [tool-use-and-gateways.md](collections/ai-and-agents/tool-use-and-gateways.md) |
+| Evaluation and Safety | Test prompts and reduce bad answers | [evaluation-and-safety.md](collections/ai-and-agents/evaluation-and-safety.md) |
+| Debugging and Tracing | See what an AI app did | [debugging-and-tracing.md](collections/ai-and-agents/debugging-and-tracing.md) |
 
 ## How to explore
 
@@ -76,6 +91,8 @@ You do not need write access to this repository.
 | Edit the library yourself | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 New here? The [contributor guide](CONTRIBUTING.md) starts with the easiest options, including editing a file on the GitHub website. Entries follow the [resource template](templates/resource-template.md).
+
+Look for issues labeled `good first issue` if you want a small starter task.
 
 ## Maintainers
 

@@ -4,11 +4,17 @@ A collection is a subject area with its own folder. Each category inside that su
 
 ```text
 collections/
-└── developer-tools/
+├── developer-tools/
+│   ├── README.md
+│   └── <category>.md
+└── ai-and-agents/
     ├── README.md
     └── <category>.md
 ```
 
-[Developer Tools](developer-tools/README.md) is the collection that exists today.
+Current collections:
 
-Adding another subject means a new folder, a short index, and maintainers who will review it. Do not add the folder until that decision is made. The way to propose one is an issue, not an empty directory.
+- [Developer Tools](developer-tools/README.md)
+- [AI and AI Agents](ai-and-agents/README.md)
+
+Adding another subject means a new folder, a short index, and maintainers who will review it. Do not add an empty folder for later. Propose new subjects with an issue.

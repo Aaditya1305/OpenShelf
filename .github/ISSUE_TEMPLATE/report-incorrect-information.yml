@@ -3,7 +3,6 @@ description: Tell us about a description, license, price, platform, or other fac
 title: "Correction: "
 labels:
   - correction
-  - developer-tools
 body:
   - type: markdown
     attributes:

@@ -30,7 +30,12 @@ You do not need to add a whole new tool on your first try.
 4. Check the license on the project site. A free download can still be proprietary.
 5. Put the tool in an existing category. New categories and new collections are maintainer decisions. Open an issue to discuss them. Do not add an empty folder.
 
-The current categories are listed in the [Developer Tools index](collections/developer-tools/README.md).
+Current collections:
+
+- [Developer Tools](collections/developer-tools/README.md)
+- [AI and AI Agents](collections/ai-and-agents/README.md)
+
+For AI suggestions, remember that a tool license is not the same as a model license.
 
 ## Method A — GitHub issues
 
@@ -90,7 +95,7 @@ Use one branch per tool, or one branch for a single correction.
 
 **4. Edit the category file**
 
-Open the file under `collections/developer-tools/`. Add the entry in the same shape as the neighbors. The template explains every field:
+Open the matching file under `collections/developer-tools/` or `collections/ai-and-agents/`. Add the entry in the same shape as the neighbors. The template explains every field:
 
 [templates/resource-template.md](templates/resource-template.md)
 
