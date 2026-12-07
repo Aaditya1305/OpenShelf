@@ -1,0 +1,30 @@
+name: Validate resources
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+# Read-only. This workflow must not merge, approve, or write repository content.
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate resources
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # scripts/validate_resources.py uses the Python standard library only.
+      # Do not add an install step unless the script grows a real dependency.
+
+      - name: Validate resource files
+        run: python scripts/validate_resources.py

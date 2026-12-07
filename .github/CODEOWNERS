@@ -1,0 +1,13 @@
+# Code owners for OpenShelf.
+#
+# This file does not block a merge by itself. Branch protection on main
+# must also require review from Code Owners. See docs/repository-settings.md.
+#
+# The core reviewer is not listed yet. Add @REVIEWER_GITHUB_USERNAME beside
+# the owner after that person accepts the role in MAINTAINERS.md.
+
+* @hosama-adem
+/.github/ @hosama-adem
+/scripts/ @hosama-adem
+/LICENSE @hosama-adem
+/LICENSE-MIT @hosama-adem

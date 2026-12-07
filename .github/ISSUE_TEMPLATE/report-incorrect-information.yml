@@ -1,0 +1,66 @@
+name: Report incorrect information
+description: Tell us about a description, license, price, platform, or other fact that is wrong.
+title: "Correction: "
+labels:
+  - correction
+  - developer-tools
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when an entry is misleading. A link to the publisher's page helps a maintainer confirm the change.
+
+        Pricing and license are separate. A tool can be free to download and still be proprietary.
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      placeholder: Docker
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: File path
+      description: Where the entry lives, if you know it.
+      placeholder: collections/developer-tools/devops-infrastructure.md
+    validations:
+      required: false
+  - type: dropdown
+    id: field
+    attributes:
+      label: What is wrong?
+      options:
+        - Description
+        - Official website
+        - Category
+        - Pricing
+        - License
+        - Platforms
+        - Documentation link
+        - The tool no longer exists
+        - More than one of these
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What the entry says now
+      description: Quote the part that is wrong. A short quote is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What it should say
+      description: Write the correction in your own words.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: An official page that supports the correction. License files and pricing pages are ideal.
+      placeholder: https://docs.docker.com/subscription/desktop-license/
+    validations:
+      required: true

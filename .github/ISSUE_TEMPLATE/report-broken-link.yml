@@ -1,0 +1,64 @@
+name: Report a broken link
+description: Tell us about an official website or documentation link that no longer works.
+title: "Broken link: "
+labels:
+  - broken-link
+  - developer-tools
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form when a link in the library fails. Include the page you were reading so a maintainer can find the entry.
+
+        Some sites block automated checks or certain regions. If the site loads for you in a browser but looked wrong once, say what you saw.
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      description: The heading of the entry. If the link is not inside an entry, say which document it is in.
+      placeholder: Bruno
+    validations:
+      required: true
+  - type: input
+    id: broken-url
+    attributes:
+      label: Link that failed
+      description: Copy the URL from the entry.
+      placeholder: https://docs.usebruno.com/
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Where it appears
+      description: The file path, if you know it.
+      placeholder: collections/developer-tools/api-development.md
+    validations:
+      required: false
+  - type: dropdown
+    id: what-happened
+    attributes:
+      label: What happened
+      options:
+        - The page returned 404 or a similar error
+        - The site no longer exists or the domain changed
+        - The link redirects somewhere unrelated
+        - The page loads, but it is not the official website or docs
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: replacement
+    attributes:
+      label: Replacement URL
+      description: The official page that should be used instead, if you found one.
+      placeholder: https://www.usebruno.com/
+    validations:
+      required: false
+  - type: textarea
+    id: details
+    attributes:
+      label: Anything else
+      description: Optional context, such as the date you tried the link.
+    validations:
+      required: false

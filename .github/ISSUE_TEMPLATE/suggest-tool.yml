@@ -1,0 +1,126 @@
+name: Suggest a tool
+description: Propose a developer tool for the library. A maintainer will check it before anything is added.
+title: "Tool suggestion: "
+labels:
+  - suggestion
+  - developer-tools
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for suggesting a tool. You do not need to open a pull request as well.
+
+        A free download is not the same thing as an open-source license. If you are unsure, choose "Not sure" and a maintainer will look it up. Please use the official website, with no referral or affiliate link.
+
+        Maintainer review is required. Filing this form does not add the tool by itself.
+  - type: input
+    id: tool-name
+    attributes:
+      label: Tool name
+      description: The name the project uses for itself.
+      placeholder: Bruno
+    validations:
+      required: true
+  - type: input
+    id: website
+    attributes:
+      label: Official website
+      description: The publisher's site, or the project's own repository if that is its home page.
+      placeholder: https://www.usebruno.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Pick the closest Developer Tools category. Ask in the last field if none of these fit. Do not request a whole new collection here.
+      options:
+        - Code Editors and IDEs
+        - API Development and Testing
+        - Database Management Tools
+        - Git and Version Control
+        - Terminals and Shells
+        - Testing and Debugging
+        - DevOps and Infrastructure
+        - Developer Utilities
+    validations:
+      required: true
+  - type: dropdown
+    id: tool-type
+    attributes:
+      label: Tool type
+      description: What kind of tool is it?
+      options:
+        - Desktop application
+        - Web application
+        - Command-line tool
+        - Terminal application
+        - Library
+        - Browser tools
+        - Self-hosted application
+        - Hosted service
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: In your own words, what does a person do with this tool? Two to four sentences is enough. Please do not paste the marketing page.
+      placeholder: Bruno is a local-first API client. It stores request collections as files so a team can commit them with Git.
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      description: How can someone obtain it today?
+      options:
+        - Free
+        - Freemium
+        - Paid
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: open-source
+    attributes:
+      label: Open-source status
+      description: Check the project's license page if you can. Name the license in the description when you know it, for example MIT or GPL-3.0.
+      options:
+        - Open source, and I named the license in the description
+        - Source-available, but not an OSI open-source license
+        - Proprietary
+        - Not applicable (hosted service)
+        - Not sure
+    validations:
+      required: true
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Supported platforms
+      description: Select the platforms you have confirmed. If you are not sure, say so in the last field instead of guessing.
+      options:
+        - label: Windows
+        - label: macOS
+        - label: Linux
+        - label: Web
+        - label: Other, or I am not sure (explain below)
+    validations:
+      required: true
+  - type: input
+    id: documentation
+    attributes:
+      label: Official documentation
+      description: A link to the publisher's docs. Leave blank if you cannot find them.
+      placeholder: https://docs.usebruno.com/
+    validations:
+      required: false
+  - type: textarea
+    id: why
+    attributes:
+      label: Why should this tool be included?
+      description: Who is it useful for, and what would be missing from the library without it?
+      placeholder: It is a practical Postman alternative for people who want collections in Git rather than in a hosted account.
+    validations:
+      required: true
