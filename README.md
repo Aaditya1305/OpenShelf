@@ -1,4 +1,4 @@
-<p align="center">
+⁷<p align="center">
   <img src="assets/openshelf-wordmark.png" alt="OpenShelf. Discover. Explore. Contribute." width="680">
 </p>
 
@@ -96,8 +96,7 @@ Look for issues labeled `good first issue` if you want a small starter task.
 
 ## Maintainers
 
-[Hosama Adem](https://github.com/hosama-adem) founded OpenShelf and reviews what gets merged. A second maintainer has not been appointed yet. The validation check looks at structure only. It does not approve a tool.
-
+[Hosama Adem](https://github.com/hosama-adem) founded OpenShelf and reviews what gets merged. 
 Roles and the review checklist are in [MAINTAINERS.md](MAINTAINERS.md). GitHub settings that protect `main` are listed in [Repository settings](docs/repository-settings.md). Those settings are applied in GitHub, not by the files alone.
 
 ## Community
