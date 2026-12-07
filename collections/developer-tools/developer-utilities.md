@@ -39,20 +39,20 @@ Developers who search a repository from the terminal, or whose editor already sh
 - Category: Developer Utilities
 - Type: Command-line tool
 - Pricing: Free
-- License: MIT for the program; the manual is CC BY 3.0
+- License: MIT for jq; docs CC BY 3.0; bundled decNumber library under ICU License
 - Platforms: Windows, macOS, Linux
 - Documentation: https://jqlang.org/manual/
 
 ### Description
 
-jq filters and reshapes JSON from the command line. A typical use is picking one field out of an API response inside a shell pipeline. The program is MIT-licensed. The project's documentation is under CC BY 3.0, which is a different license from the code. It also bundles the decNumber library under that library's license.
+jq filters and reshapes JSON from the command line. A typical use is picking one field out of an API response inside a shell pipeline. The program is MIT-licensed. The project's documentation is under CC BY 3.0, which is a different license from the code. The bundled decNumber library is under the ICU License; the project's COPYING file lists this and other third-party notices.
 
 ### Key Features
 
 - Query and transform JSON in a pipeline
 - Pretty-print API responses
 - No runtime service and no account
-- MIT-licensed program, with docs under CC BY 3.0
+- Component licenses and third-party notices are listed in the project's COPYING file
 
 ### Best For
 
@@ -60,7 +60,7 @@ Developers who handle JSON in the shell and want a single tool for filtering it.
 
 ### Last Verified
 
-2026-12-03
+2026-12-07
 
 ## fzf
 
