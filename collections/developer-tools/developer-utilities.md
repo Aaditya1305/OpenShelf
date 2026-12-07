@@ -85,7 +85,7 @@ fzf is a fuzzy finder. It reads a list of lines, filters them as you type, and p
 
 ### Best For
 
-Developers who want a keyboard picker for files, branches, and shell history.
+People who want to quickly find a file, switch to a Git branch, or search shell history by typing a few letters instead of remembering exact names.
 
 ### Last Verified
 
