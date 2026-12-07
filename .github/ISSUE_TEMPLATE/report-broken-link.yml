@@ -3,7 +3,6 @@ description: Tell us about an official website or documentation link that no lon
 title: "Broken link: "
 labels:
   - broken-link
-  - developer-tools
 body:
   - type: markdown
     attributes:

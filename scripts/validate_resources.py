@@ -31,6 +31,14 @@ EXPECTED_CATEGORY = {
     "collections/developer-tools/testing-debugging.md": "Testing and Debugging",
     "collections/developer-tools/devops-infrastructure.md": "DevOps and Infrastructure",
     "collections/developer-tools/developer-utilities.md": "Developer Utilities",
+    "collections/ai-and-agents/model-api-providers.md": "Model and API Providers",
+    "collections/ai-and-agents/local-models-and-runtimes.md": "Local Models and Runtimes",
+    "collections/ai-and-agents/chat-apps-and-interfaces.md": "Chat Apps and Interfaces",
+    "collections/ai-and-agents/agent-builders.md": "Agent Builders",
+    "collections/ai-and-agents/retrieval-and-knowledge.md": "Retrieval and Knowledge",
+    "collections/ai-and-agents/tool-use-and-gateways.md": "Tool Use and Gateways",
+    "collections/ai-and-agents/evaluation-and-safety.md": "Evaluation and Safety",
+    "collections/ai-and-agents/debugging-and-tracing.md": "Debugging and Tracing",
 }
 
 REQUIRED_FIELDS = (
