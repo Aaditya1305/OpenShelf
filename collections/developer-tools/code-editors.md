@@ -161,7 +161,7 @@ Developers who like modal editing and want language-aware features without build
 
 ### Description
 
-Zed is a collaborative code editor built for responsive editing and a built-in assistant workflow. Most of the editor source is GPL-3.0-or-later, and some reusable parts are Apache-2.0. Accounts and Zed-operated services are covered by Zed's terms of service, which are separate from those source licenses. Check the download page for the current state of each platform build.
+Zed is a collaborative code editor built for responsive editing and a built-in assistant workflow. Most of the editor source is GPL-3.0-or-later, and some reusable parts are Apache-2.0. Accounts and Zed-operated services are covered by Zed's terms of service, which are separate from those source licenses. Stable builds are available for macOS, Linux, and Windows.
 
 ### Key Features
 
@@ -176,7 +176,7 @@ Developers who want a graphical editor with collaboration built in, and who will
 
 ### Last Verified
 
-2026-12-03
+2026-12-07
 
 ## IntelliJ IDEA
 

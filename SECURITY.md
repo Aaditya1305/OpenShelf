@@ -6,12 +6,15 @@ OpenShelf is a documentation repository. It does not run a service, store passwo
 
 If you find a credential, a token, or a workflow change that could harm contributors, do not open a public issue that contains the secret.
 
-After the repository is on GitHub, use **Security > Report a vulnerability** so the report stays private. Until private vulnerability reporting is enabled, use the private contact in [MAINTAINERS.md](MAINTAINERS.md).
+Preferred private path:
+
+1. Use GitHub **Security > Report a vulnerability**, once private vulnerability reporting is enabled on this repository.
+2. If that option is not available yet, message the project owner listed in [MAINTAINERS.md](MAINTAINERS.md) privately.
 
 Broken links and ordinary mistakes belong in the public issue forms:
 
-- [Report a broken link](.github/ISSUE_TEMPLATE/report-broken-link.yml)
-- [Report incorrect information](.github/ISSUE_TEMPLATE/report-incorrect-information.yml)
+- [Report a broken link](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-broken-link.yml)
+- [Report incorrect information](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-incorrect-information.yml)
 
 ## Workflow permissions
 

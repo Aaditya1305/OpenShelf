@@ -2,12 +2,25 @@
 
 Thank you for helping the library. You can contribute if you have never used Git. You do not need permission, and you do not need write access to the original repository.
 
+Repository: [https://github.com/hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf)
+
 There are two ways to contribute:
 
 - **Issues**, if you want a maintainer to make the edit.
 - **Pull requests**, if you want to edit the file yourself.
 
 Please read the [Code of Conduct](CODE_OF_CONDUCT.md). Disagreement about a tool is fine. Disrespect is not.
+
+## Easy first contributions
+
+If this is your first open-source change, start small:
+
+1. Fix a typo or unclear sentence in an existing entry.
+2. Report a broken link with the issue form.
+3. Suggest one tool with the suggestion form, without opening a pull request.
+4. Look for issues labeled `good first issue` or `help wanted` once those labels are in use.
+
+You do not need to add a whole new tool on your first try.
 
 ## Before you add a tool
 
@@ -25,9 +38,9 @@ Use an issue when you do not want to edit Markdown, or when you are unsure the t
 
 | Form | Use it for |
 | --- | --- |
-| [Suggest a tool](.github/ISSUE_TEMPLATE/suggest-tool.yml) | A tool that should be added |
-| [Report a broken link](.github/ISSUE_TEMPLATE/report-broken-link.yml) | A website or docs link that fails |
-| [Report incorrect information](.github/ISSUE_TEMPLATE/report-incorrect-information.yml) | A wrong license, price, platform, or description |
+| [Suggest a tool](https://github.com/hosama-adem/OpenShelf/issues/new?template=suggest-tool.yml) | A tool that should be added |
+| [Report a broken link](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-broken-link.yml) | A website or docs link that fails |
+| [Report incorrect information](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-incorrect-information.yml) | A wrong license, price, platform, or description |
 
 On GitHub, open **Issues**, choose **New issue**, and pick the form. Fields marked required need an answer. If you do not know the license, say so. A maintainer will check it. Guessing "open source" because the tool is free causes extra work for everyone.
 
@@ -43,13 +56,13 @@ You can edit on the GitHub website, or on your computer. Both end as a pull requ
 
 ### On the GitHub website
 
-This path fits a small edit.
+This path fits a small edit and is often the easiest first contribution.
 
 1. Sign in to GitHub.
 2. Open the category file you want to change, for example [API Development and Testing](collections/developer-tools/api-development.md).
 3. Select the pencil icon (**Edit this file**). GitHub asks you to fork the repository if you do not have write access. Fork it.
 4. Add or update the entry using the [resource template](templates/resource-template.md).
-5. Choose **Propose changes**, then open the pull request against the `main` branch of the original repository.
+5. Choose **Propose changes**, then open the pull request against the `main` branch of [hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf).
 6. Fill in the pull request checklist.
 
 ### On your computer
@@ -58,7 +71,7 @@ Install [Git](https://git-scm.com/downloads) first. The examples below use a ter
 
 **1. Fork the repository**
 
-On the original repository page, select **Fork**. This creates a copy under your account. You can edit that copy. You are not writing to the original.
+On [hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf), select **Fork**. This creates a copy under your account. You can edit that copy. You are not writing to the original.
 
 **2. Clone your fork**
 
@@ -122,7 +135,7 @@ git push -u origin add-bruno
 
 GitHub prints a link after the push. You can also open your fork, choose the branch, and select **Compare & pull request**.
 
-The base repository is the original OpenShelf repository. The base branch is `main`. The compare branch is your fork and your branch.
+The base repository is [hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf). The base branch is `main`. The compare branch is your fork and your branch.
 
 Complete the checklist in the pull request form. Mention the issue number if you have one, for example `Closes #12`.
 

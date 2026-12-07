@@ -12,7 +12,13 @@ Version numbers, once this project is tagged, follow [Semantic Versioning](https
 - Initial repository structure and contributor documentation.
 - Developer Tools collection, with a small reviewed starter set in each category.
 - Issue forms for tool suggestions, broken links, and incorrect information.
-- Maintainer review checklist and a CODEOWNERS template.
+- Maintainer review checklist and CODEOWNERS for `@hosama-adem`.
 - Resource validation script and a GitHub Actions workflow that runs it.
 
-No version has been tagged yet. The project owner tags releases after publishing the repository.
+### Changed
+
+- README and CONTRIBUTING now point to the live repository and issue forms.
+- Maintainer docs reflect a single appointed owner until a second maintainer accepts the role.
+- Repository settings guide records what still must be configured in GitHub before a public announcement.
+
+No version has been tagged yet. The project owner tags releases when ready.
