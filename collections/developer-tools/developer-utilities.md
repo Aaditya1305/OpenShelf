@@ -27,7 +27,7 @@ ripgrep searches the contents of files from the terminal. It respects `.gitignor
 
 ### Best For
 
-Developers who search a repository from the terminal, or whose editor already shells out to ripgrep.
+Anyone who wants to find where a word or error message appears across a project. Run `rg "error"` from the project folder to see the matching files and lines.
 
 ### Last Verified
 
