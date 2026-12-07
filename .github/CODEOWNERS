@@ -3,8 +3,9 @@
 # This file does not block a merge by itself. Branch protection on main
 # must also require review from Code Owners. See docs/repository-settings.md.
 #
-# The core reviewer is not listed yet. Add @REVIEWER_GITHUB_USERNAME beside
-# the owner after that person accepts the role in MAINTAINERS.md.
+# A second reviewer is not appointed yet. After that person accepts the role
+# in MAINTAINERS.md, add their GitHub username beside @hosama-adem on each
+# rule below. Do not invent an account.
 
 * @hosama-adem
 /.github/ @hosama-adem

@@ -39,7 +39,7 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the project owner listed in [MAINTAINERS.md](MAINTAINERS.md), using the private contact published there. All complaints will be reviewed and investigated promptly and fairly.
 
-Do not put private details in a public GitHub issue. The project owner needs to replace the contact placeholder in MAINTAINERS.md with a real private address before inviting people to the repository.
+Do not put private details in a public GitHub issue.
 
 All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

@@ -2,16 +2,16 @@
 
 OpenShelf is reviewed by people. Automation can check the shape of an entry. It cannot decide that a tool is accurate, useful, or welcome.
 
-The project owner is filled in. The core maintainer line stays open until that person accepts the role. Do not invent an account to fill it.
+The project owner is filled in. A second maintainer has not been appointed yet. Leave that row empty until a real person accepts the role in public. Do not invent a name or GitHub username.
 
 ## People
 
 | Role | Who | GitHub username |
 | --- | --- | --- |
 | Project owner | Hosama Adem | [@hosama-adem](https://github.com/hosama-adem) |
-| Core maintainer | _Add your reviewer's name_ | `@REVIEWER_GITHUB_USERNAME` |
+| Core maintainer | Not appointed yet | — |
 
-Private contact for [Code of Conduct](CODE_OF_CONDUCT.md) reports: message [@hosama-adem](https://github.com/hosama-adem) directly, or use a private GitHub security advisory. Do not put private details in a public issue. A private email can be added here later if the owner wants one published.
+Private contact for [Code of Conduct](CODE_OF_CONDUCT.md) reports: message [@hosama-adem](https://github.com/hosama-adem) directly, or use a private GitHub security advisory once that feature is enabled. Do not put private details in a public issue. A private email can be published here later if the owner wants one.
 
 Community contributors are everyone whose work is merged. There is no credits list until that happens. Git history is the record.
 
@@ -56,9 +56,11 @@ The GitHub Actions check covers formatting, required fields, URL shape, duplicat
 
 ## How decisions are made
 
+While only the project owner is appointed, that person reviews and merges work alone. The rules below still apply when a second maintainer joins.
+
 - Small corrections, such as a fixed link or a clearer sentence, can be merged by one maintainer after the checklist passes.
 - A new tool needs one maintainer review. If the owner and the core maintainer disagree, they talk in the pull request. The owner decides and writes down why.
-- A new category inside Developer Tools, or a new collection, needs both the owner and the core maintainer to agree that someone will keep it reviewed. Do not add an empty folder "for later."
+- A new category inside Developer Tools, or a new collection, needs the owner to agree that someone will keep it reviewed. When a second maintainer exists, both should agree. Do not add an empty folder "for later."
 - Removing a tool is a normal edit when the project is abandoned, the link is unsafe, or the entry cannot be made accurate. Say why in the pull request.
 
 ## Appointing a maintainer

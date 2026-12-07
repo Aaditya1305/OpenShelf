@@ -128,7 +128,7 @@ Developers who live in the terminal and want Git status and staging to be faster
 - Pricing: Free
 - License: Proprietary
 - Platforms: Windows, macOS
-- Documentation: https://www.sourcetreeapp.com/
+- Documentation: https://confluence.atlassian.com/get-started-with-sourcetree
 
 ### Description
 

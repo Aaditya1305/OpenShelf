@@ -40,7 +40,7 @@ YYYY-MM-DD
 | --- | --- |
 | Official Website | The publisher's site, or the project's own repository when that is the home page. No referral parameters, shorteners, or affiliate links. |
 | Category | The category name exactly as it appears in the collection index. Do not invent a category in the same edit. |
-| Type | A short kind, such as Desktop application, Web application, Command-line tool, Terminal application, Library, Browser tools, Self-hosted application, or Hosted service. |
+| Type | A short kind, such as Desktop application, Web application, Command-line tool, Terminal application, Library, Browser tools, Self-hosted application, Hosted service, or Shell configuration. |
 | Pricing | `Free`, `Freemium`, or `Paid`. You may add a short clause after that word. A free download can still be proprietary. |
 | License | The software license for the thing you are describing, such as `MIT`, `Apache-2.0`, `GPL-3.0-or-later`, `Proprietary`, or `Not applicable`. If only part of the product is open source, say which part. |
 | Platforms | Operating systems or environments you checked. |

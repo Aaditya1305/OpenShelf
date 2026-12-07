@@ -70,16 +70,16 @@ You do not need write access to this repository.
 
 | You want to | Start here |
 | --- | --- |
-| Suggest a tool without using Git | [Suggest a tool](.github/ISSUE_TEMPLATE/suggest-tool.yml) |
-| Report a link that fails | [Report a broken link](.github/ISSUE_TEMPLATE/report-broken-link.yml) |
-| Fix a fact | [Report incorrect information](.github/ISSUE_TEMPLATE/report-incorrect-information.yml) |
+| Suggest a tool without using Git | [Suggest a tool](https://github.com/hosama-adem/OpenShelf/issues/new?template=suggest-tool.yml) |
+| Report a link that fails | [Report a broken link](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-broken-link.yml) |
+| Fix a fact | [Report incorrect information](https://github.com/hosama-adem/OpenShelf/issues/new?template=report-incorrect-information.yml) |
 | Edit the library yourself | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before a pull request. Entries follow the [resource template](templates/resource-template.md).
+New here? The [contributor guide](CONTRIBUTING.md) starts with the easiest options, including editing a file on the GitHub website. Entries follow the [resource template](templates/resource-template.md).
 
 ## Maintainers
 
-[Hosama Adem](https://github.com/hosama-adem) founded OpenShelf and reviews what gets merged. The validation check looks at structure only. It does not approve a tool.
+[Hosama Adem](https://github.com/hosama-adem) founded OpenShelf and reviews what gets merged. A second maintainer has not been appointed yet. The validation check looks at structure only. It does not approve a tool.
 
 Roles and the review checklist are in [MAINTAINERS.md](MAINTAINERS.md). GitHub settings that protect `main` are listed in [Repository settings](docs/repository-settings.md). Those settings are applied in GitHub, not by the files alone.
 

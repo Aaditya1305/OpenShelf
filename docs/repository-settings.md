@@ -1,15 +1,30 @@
 # Repository settings
 
-These settings live in GitHub. Adding files to this repository does not turn them on. The project owner configures them after creating the remote repository.
+These settings live in GitHub. Adding files to this repository does not turn them on. The project owner configures them in the GitHub UI.
 
 Nothing here grants access to a person. Do not invent accounts to fill the fields.
 
-## Repository
+## Current repository
 
-- Visibility: **Public**, so people can read and contribute without asking first.
-- Default branch: **main**.
-- Features worth enabling: Issues, Pull requests, Discussions only if maintainers are ready to watch them. Discussions are optional for the first release.
-- Features to leave off until needed: Wikis, GitHub Pages, and projects boards. The library is the Markdown in `collections/`.
+Remote: [https://github.com/hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf)
+
+Checked against GitHub on 2026-12-07:
+
+| Item | Observed state |
+| --- | --- |
+| Visibility | Public |
+| Default branch | `main` |
+| Issues | Enabled |
+| Wiki | Enabled in GitHub; the project documentation lives in this repository, so the wiki can be turned off if you want one place for docs |
+| GitHub Pages | Off |
+| Branch protection on `main` | Not configured |
+| Repository rulesets | None |
+| Private vulnerability reporting | Off |
+| Secret scanning / push protection | Off |
+| Issue labels used by forms | Not created yet (`suggestion`, `broken-link`, `correction`, `developer-tools`, `needs-maintainer-review`) |
+| Validate resources workflow | Has run successfully on `main` |
+
+Update this table when the settings change.
 
 ## Who can write
 
@@ -21,23 +36,23 @@ Suggested access while the project is small:
 
 | Person | Repository role | Why |
 | --- | --- | --- |
-| Project owner | Admin | Creates the repository, sets branch protection, and appoints maintainers |
-| Core maintainer | Maintain or Write | Reviews and merges pull requests. Admin is unnecessary for review work |
+| Project owner ([@hosama-adem](https://github.com/hosama-adem)) | Admin | Owns the repository, sets branch protection, and appoints maintainers |
+| Core maintainer | Maintain or Write | Reviews and merges pull requests, after that person is appointed in [MAINTAINERS.md](../MAINTAINERS.md) |
 | Everyone else | Read | Opens issues and pull requests from forks |
 
-Replace the placeholders in [MAINTAINERS.md](../MAINTAINERS.md) and [.github/CODEOWNERS](../.github/CODEOWNERS) with real GitHub usernames before you require code-owner review. A commented CODEOWNERS file assigns nobody.
+[.github/CODEOWNERS](../.github/CODEOWNERS) already lists `@hosama-adem`. Add a second username there only after that person accepts the role.
 
 ## Branch protection
 
-Protect `main`. GitHub offers classic branch protection and repository rulesets. Either one can express the rules below. Use whichever screen your account shows, and apply it to `main` only at the start.
+Protect `main`. GitHub offers classic branch protection and repository rulesets. Either one can express the rules below. Apply them to `main`.
 
 Turn on:
 
 - Require a pull request before merging.
 - Require at least **1** approval.
 - Dismiss stale approvals when new commits are pushed.
-- Require review from Code Owners, **after** CODEOWNERS lists real users. Until then, leave this off so GitHub does not wait on accounts that do not exist.
-- Require status checks to pass before merging. Select the **Validate resources** check once it has run at least once on `main`.
+- Require review from Code Owners once you want CODEOWNERS to block merges. With only the owner listed, that setting mainly reminds you to review your own pull requests from forks or collaborator branches.
+- Require status checks to pass before merging. Select the **Validate resources** check. It has already run on `main`.
 - Require conversation resolution before merging.
 - Do not allow force pushes.
 - Do not allow deletions.
@@ -49,7 +64,7 @@ The validation workflow does not approve or merge pull requests. A green check m
 
 ## Workflow files
 
-Keep `.github/workflows/` covered by CODEOWNERS once usernames are real, so a change to the validator workflow needs the owner's review.
+Keep `.github/workflows/` covered by CODEOWNERS so a change to the validator workflow needs the owner's review.
 
 In **Settings > Actions > General**:
 
@@ -67,8 +82,15 @@ Issue forms in `.github/ISSUE_TEMPLATE/` request labels. Create these labels so 
 | `correction` | `#FBCA04` | A factual mistake in an entry |
 | `developer-tools` | `#1D76DB` | The Developer Tools collection |
 | `needs-maintainer-review` | `#BFD4F2` | A maintainer still needs to look |
+| `good first issue` | `#7057ff` | A small, well-scoped first contribution |
+| `help wanted` | `#008672` | Work where community help is welcome |
+| `documentation` | `#0075ca` | Docs-only improvements |
 
-Blank issues stay enabled so a report that does not fit a form can still be filed. Prefer the forms when they fit.
+GitHub also ships default labels such as `bug` and `enhancement`. Keep them if they help. Prefer the forms when a request fits one.
+
+Blank issues stay enabled so a report that does not fit a form can still be filed.
+
+Before announcing the project, open a few issues yourself and mark the easy ones with `good first issue`. Examples: fix a typo, improve one unclear sentence, or verify a single entry's pricing and license.
 
 ## Security and secrets
 

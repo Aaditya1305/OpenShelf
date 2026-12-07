@@ -59,6 +59,7 @@ body:
         - Browser tools
         - Self-hosted application
         - Hosted service
+        - Shell configuration
         - Other
     validations:
       required: true
