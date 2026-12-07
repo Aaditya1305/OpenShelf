@@ -1,9 +1,8 @@
 name: Suggest a tool
-description: Propose a developer tool for the library. A maintainer will check it before anything is added.
+description: Propose a tool for OpenShelf. A maintainer will check it before anything is added.
 title: "Tool suggestion: "
 labels:
   - suggestion
-  - developer-tools
 body:
   - type: markdown
     attributes:
@@ -12,13 +11,15 @@ body:
 
         A free download is not the same thing as an open-source license. If you are unsure, choose "Not sure" and a maintainer will look it up. Please use the official website, with no referral or affiliate link.
 
+        For AI tools, remember that a tool license is not the same as a model license.
+
         Maintainer review is required. Filing this form does not add the tool by itself.
   - type: input
     id: tool-name
     attributes:
       label: Tool name
       description: The name the project uses for itself.
-      placeholder: Bruno
+      placeholder: Ollama
     validations:
       required: true
   - type: input
@@ -26,14 +27,24 @@ body:
     attributes:
       label: Official website
       description: The publisher's site, or the project's own repository if that is its home page.
-      placeholder: https://www.usebruno.com/
+      placeholder: https://ollama.com/
+    validations:
+      required: true
+  - type: dropdown
+    id: collection
+    attributes:
+      label: Collection
+      description: Which OpenShelf collection should this belong to?
+      options:
+        - Developer Tools
+        - AI and AI Agents
     validations:
       required: true
   - type: dropdown
     id: category
     attributes:
       label: Category
-      description: Pick the closest Developer Tools category. Ask in the last field if none of these fit. Do not request a whole new collection here.
+      description: Pick the closest category. If none fit, say so in the last field.
       options:
         - Code Editors and IDEs
         - API Development and Testing
@@ -43,6 +54,14 @@ body:
         - Testing and Debugging
         - DevOps and Infrastructure
         - Developer Utilities
+        - Model and API Providers
+        - Local Models and Runtimes
+        - Chat Apps and Interfaces
+        - Agent Builders
+        - Retrieval and Knowledge
+        - Tool Use and Gateways
+        - Evaluation and Safety
+        - Debugging and Tracing
     validations:
       required: true
   - type: dropdown
@@ -68,7 +87,7 @@ body:
     attributes:
       label: Description
       description: In your own words, what does a person do with this tool? Two to four sentences is enough. Please do not paste the marketing page.
-      placeholder: Bruno is a local-first API client. It stores request collections as files so a team can commit them with Git.
+      placeholder: Ollama helps you download and run language models on your own computer with simple commands.
     validations:
       required: true
   - type: dropdown
@@ -87,7 +106,7 @@ body:
     id: open-source
     attributes:
       label: Open-source status
-      description: Check the project's license page if you can. Name the license in the description when you know it, for example MIT or GPL-3.0.
+      description: Check the project's license page if you can. Name the license in the description when you know it, for example MIT or Apache-2.0.
       options:
         - Open source, and I named the license in the description
         - Source-available, but not an OSI open-source license
@@ -114,7 +133,7 @@ body:
     attributes:
       label: Official documentation
       description: A link to the publisher's docs. Leave blank if you cannot find them.
-      placeholder: https://docs.usebruno.com/
+      placeholder: https://docs.ollama.com/
     validations:
       required: false
   - type: textarea
@@ -122,6 +141,6 @@ body:
     attributes:
       label: Why should this tool be included?
       description: Who is it useful for, and what would be missing from the library without it?
-      placeholder: It is a practical Postman alternative for people who want collections in Git rather than in a hosted account.
+      placeholder: It is one of the easiest ways for beginners to try a local model without building a server first.
     validations:
       required: true
