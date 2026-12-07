@@ -1,6 +1,6 @@
 # Contributing to OpenShelf
 
-Thank you for helping the library. You can contribute if you have never used Git. You do not need permission, and you do not need write access to the original repository.
+Thank you for helping the library. You can contribute if you have never used Git. You can propose a change from your own fork; you do not need write access to the original repository.
 
 Repository: [https://github.com/hosama-adem/OpenShelf](https://github.com/hosama-adem/OpenShelf)
 
