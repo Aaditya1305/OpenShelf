@@ -144,3 +144,32 @@ Developers following Microsoft's AutoGen docs who need a clear starting point fo
 ### Last Verified
 
 2026-12-07
+
+## Pydantic AI
+
+- Official Website: https://pydantic.dev/pydantic-ai/
+- Category: Agent Builders
+- Type: Library
+- Pricing: Free
+- License: MIT for the Pydantic AI library; optional hosted Pydantic services are separate
+- Platforms: Windows, macOS, Linux (Python 3.11+)
+- Documentation: https://pydantic.dev/docs/ai/overview/
+
+### Description
+
+Pydantic AI is a Python framework for building applications where a language model can call your functions as tools and return structured results. You define an agent in code, choose a supported model provider, and use Python type hints to describe tool inputs and expected output. The core library is MIT-licensed; optional hosted services such as Logfire are separate products.
+
+### Key Features
+
+- Register Python functions as tools that an agent can call
+- Validate structured agent output with Pydantic models
+- Switch between supported model providers without rewriting the agent
+- MIT-licensed Python library
+
+### Best For
+
+Python developers who want an AI feature to call their own application code and return data in a predictable structure.
+
+### Last Verified
+
+2026-12-07
