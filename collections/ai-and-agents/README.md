@@ -6,7 +6,7 @@ This collection is written for beginners. You do not need to be an AI researcher
 
 Each category file uses the [resource template](../../templates/resource-template.md). Product names are trademarks of their owners. A listing is not an endorsement, and OpenShelf does not own the tools.
 
-**Important:** an AI tool license is not the same as a model license. A free app can still run a model that has its own rules.
+**Important:** Check both the app and model licenses. The app's license covers the software, and the model's license may set different rules for how you can use or share the model.
 
 ## Categories
 
