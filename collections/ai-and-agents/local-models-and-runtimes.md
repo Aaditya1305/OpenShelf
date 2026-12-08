@@ -128,18 +128,18 @@ Teams that need to serve models on their own infrastructure rather than only cal
 
 ### Description
 
-Transformers is a Python library for loading and running many machine learning models. It is Apache-2.0. It is a library for developers, not a chat website, and models loaded through it keep their own licenses.
+Transformers is a Python library for using pretrained AI models inside your own code. Its `pipeline()` helper can prepare input, run a model, and format the result for tasks such as text classification, image recognition, and text generation. You can also train or fine-tune supported models. The library is Apache-2.0, but downloaded model files may have their own licenses.
 
 ### Key Features
 
-- Wide model support in Python
-- Standard APIs for loading and running models
-- Large ecosystem and tutorials
-- Apache-2.0 library license
+- Ready-made pipelines for common text, image, and audio tasks
+- Load pretrained models and tokenizers from the Hugging Face Hub
+- Tools for training and fine-tuning models
+- Apache-2.0 library license; model licenses are separate
 
 ### Best For
 
-Python developers who want to load models in code and understand what each model allows.
+Python developers who want to use or fine-tune a pretrained model inside their own program instead of using a hosted chat website.
 
 ### Last Verified
 
