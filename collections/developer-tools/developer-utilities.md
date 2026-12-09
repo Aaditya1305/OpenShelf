@@ -56,7 +56,7 @@ jq filters and reshapes JSON from the command line. A typical use is picking one
 
 ### Best For
 
-Developers who handle JSON in the shell and want a single tool for filtering it.
+People who work with JSON in a terminal and need to select fields, filter arrays, or reshape API responses into data a script can use.
 
 ### Last Verified
 
