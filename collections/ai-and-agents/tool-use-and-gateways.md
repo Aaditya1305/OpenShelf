@@ -16,7 +16,7 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 
 ### Description
 
-LiteLLM gives developers one interface for calling many model providers. The open-source project is MIT-licensed. Enterprise offerings can be separate. It helps when an app must switch providers without rewriting every call.
+LiteLLM lets an application talk to many AI model providers through one shared interface. Developers can use the same interface when switching between providers, instead of writing a separate integration for each one.
 
 ### Key Features
 
