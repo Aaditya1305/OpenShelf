@@ -9,14 +9,14 @@ Entries follow the [resource template](../../templates/resource-template.md). Na
 - Official Website: https://ollama.com/
 - Category: Local Models and Runtimes
 - Type: Desktop application
-- Pricing: Free
+- Pricing: Freemium (local models run on your hardware at no charge; cloud models are billed per token, with paid plans available)
 - License: MIT for the Ollama software; each model keeps its own license
 - Platforms: Windows, macOS, Linux
 - Documentation: https://docs.ollama.com/
 
 ### Description
 
-Ollama helps you download and run language models locally with simple commands. The Ollama software is MIT-licensed. The models you pull each have their own license, which you must check separately.
+Ollama installs and runs models on your own computer with simple commands, and it also offers cloud-hosted models. Running models on your own hardware does not use cloud credits; cloud model requests are billed by token, with paid plans that include monthly usage credits. Ollama's software is MIT-licensed, but each model keeps its own license.
 
 ### Key Features
 
