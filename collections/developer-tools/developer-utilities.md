@@ -235,3 +235,31 @@ Developers who need a temporary public address for a service running on their ow
 ### Last Verified
 
 2026-12-03
+
+## Delta
+
+- Official Website: https://github.com/dandavison/delta
+- Category: Developer Utilities
+- Type: Command-line tool
+- Pricing: Free
+- License: MIT
+- Platforms: Windows, macOS, Linux
+- Documentation: https://dandavison.github.io/delta/
+
+### Description
+
+Delta formats Git changes and search results for reading in a terminal. It highlights changes within a line, which helps you spot a small edit in a long block of code. An optional side-by-side view puts the old and new versions next to each other.
+
+### Key Features
+
+- Syntax colors and line numbers in Git diffs
+- Optional side-by-side diffs with line wrapping
+- Highlighted output for Git blame and ripgrep
+
+### Best For
+
+Developers who review changes from the terminal and want to see exactly which part of a line changed.
+
+### Last Verified
+
+2026-12-07
