@@ -235,3 +235,32 @@ Developers who want a fast graphical editor and are ready to buy a license rathe
 ### Last Verified
 
 2026-12-03
+
+## Muxflow
+
+- Official Website: https://gal064.github.io/muxflow/
+- Category: Code Editors and IDEs
+- Type: Desktop application
+- Pricing: Free
+- License: MIT
+- Platforms: macOS and Linux desktop, Android companion app
+- Documentation: https://github.com/gal064/muxflow#documentation
+
+### Description
+
+Muxflow is a desktop workspace for coding agents running in tmux. It displays terminal sessions from local and SSH hosts alongside a file browser and Git tools. Its Android companion lets you check an agent's status and respond when it needs input.
+
+### Key Features
+
+- View sessions from several SSH hosts in one sidebar
+- Resume existing tmux sessions when you reconnect
+- Browse files and review Git changes beside the terminal
+- Receive desktop and Android notifications for supported coding agents
+
+### Best For
+
+Developers who run long coding sessions on machines they control and want to pick up those sessions from another device.
+
+### Last Verified
+
+2026-12-11
