@@ -132,14 +132,14 @@ Developers who want an open-source desktop API client and the option to keep som
 
 ### Description
 
-Bruno is a local-first API client that stores collections as files in a folder. Those files can be committed with Git, and the project does not use a cloud account as the source of truth. The open-source edition is MIT. Bruno also sells paid editions with extra features, and those paid portions are not the MIT edition.
+Bruno is a local-first API client that saves request definitions as OpenCollection YAML files in a local folder. You can version those files with Git without a Bruno cloud account. The open-source edition is MIT. Bruno also sells paid editions with extra features, and those paid portions are not the MIT edition.
 
 ### Key Features
 
 - Collections stored as files instead of in a hosted account
 - Git-friendly collaboration on request definitions
 - Offline use for the open-source edition
-- Paid editions for teams that want the additional commercial features
+- Paid editions add in-app Git actions such as committing and pushing; the free edition can use external Git tools
 
 ### Best For
 
@@ -147,7 +147,7 @@ Developers who want API requests reviewed in pull requests the same way they rev
 
 ### Last Verified
 
-2026-12-03
+2026-12-09
 
 ## Hoppscotch
 
