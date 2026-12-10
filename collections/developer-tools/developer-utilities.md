@@ -85,7 +85,7 @@ fzf is a fuzzy finder. It reads a list of lines, filters them as you type, and p
 
 ### Best For
 
-People who want to quickly find a file, switch to a Git branch, or search shell history by typing a few letters instead of remembering exact names.
+Use fzf to pick an item from a long list in your terminal, such as a file name or a command from your history. Type a few letters to narrow the list, then choose a match.
 
 ### Last Verified
 
