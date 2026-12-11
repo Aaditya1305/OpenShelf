@@ -27,7 +27,7 @@ Playwright is a browser automation library for end-to-end tests. One API drives 
 
 ### Best For
 
-Developers testing a web application in real browsers, including in CI.
+Teams that want to check what happens when someone uses their website. A test can open the site in a browser, add an item to a cart, and check that it appears before you release an update.
 
 ### Last Verified
 
