@@ -40,12 +40,12 @@ Developers who need a local container workflow and will check whether their orga
 - Type: Command-line tool
 - Pricing: Free
 - License: Apache-2.0
-- Platforms: Linux, with clients for Windows and macOS
+- Platforms: Linux, macOS and Windows with a Linux VM, and experimental support for FreeBSD 14.3+
 - Documentation: https://docs.podman.io/
 
 ### Description
 
-Podman runs OCI containers from the command line, including containers that do not need a root daemon. The command shape is close to Docker's, which helps when a document shows `docker` and you are using Podman on Linux. The project is Apache-2.0. Podman Desktop is a related graphical application. Check that application's license separately before assuming it matches the command-line tool.
+Podman builds and runs OCI containers from the command line. On Linux it can run containers as a regular user without a daemon. On macOS and Windows, the native command-line client talks to a Linux virtual machine managed by `podman machine`.
 
 ### Key Features
 
@@ -56,11 +56,11 @@ Podman runs OCI containers from the command line, including containers that do n
 
 ### Best For
 
-Linux developers who want a container engine without the Docker Desktop subscription.
+Developers who want to build and run containers from a terminal, especially on Linux where Podman can run without root privileges.
 
 ### Last Verified
 
-2026-12-03
+2026-12-11
 
 ## Kubernetes
 
