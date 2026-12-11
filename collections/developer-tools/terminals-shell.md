@@ -172,7 +172,7 @@ tmux is a terminal multiplexer. It keeps a session running after you disconnect,
 
 ### Best For
 
-Developers who SSH into machines and need a session that survives a dropped connection.
+People who run long tasks on a remote computer and want to pick up where they left off after disconnecting. For example, start a build in tmux, close your laptop, and reconnect later to see the output.
 
 ### Last Verified
 
