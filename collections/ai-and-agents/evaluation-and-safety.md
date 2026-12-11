@@ -144,3 +144,31 @@ Developers who want a known evaluation starter kit and can manage their own API 
 ### Last Verified
 
 2026-12-07
+
+## Ragas
+
+- Official Website: https://github.com/vibrantlabsai/ragas
+- Category: Evaluation and Safety
+- Type: Library
+- Pricing: Free library; model providers may charge for calls
+- License: Apache-2.0
+- Platforms: Python (local machines and servers)
+- Documentation: https://docs.ragas.io/en/stable/
+
+### Description
+
+Ragas helps Python teams evaluate apps that use language models. For a question-answering app that retrieves documents, it can score whether an answer is supported by the retrieved text and whether the most relevant passages appear early.
+
+### Key Features
+
+- Metrics for how well answers follow source text and how relevant the retrieved passages are
+- Test-question generation from a collection of documents
+- Examples for hosted model APIs and local models through Ollama
+
+### Best For
+
+Teams building a search-and-answer app that want to run the same questions after changing a prompt or search setting and see what improved or got worse.
+
+### Last Verified
+
+2026-12-10
